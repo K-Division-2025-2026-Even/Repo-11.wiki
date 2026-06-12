@@ -54,3 +54,12 @@
 | | **TOTAL** | **2.752** | **—** | **310.24** | **100%** |
 
 > 📊 **TOTAL EMBODIED ENERGY = 310.24 MJ**
+
+## 9.2 Embodied Energy using alternate materials
+
+| Sl. No. | Alternative Material | Replaces | Volume Used (cm³) | Mass (kg) | Embodied Energy (MJ) |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| 1. | PETG | Acrylic Sheet | 952.3 | 1.209 | 102.77 |
+| 2. | Plywood | Foam Board | 2500.0 | 1.500 | 22.50 |
+| 3. | PLA | Nylon | 61.3 | 0.077 | 3.23 |
+| **Total** | | | **-** | **2.786** | **128.50** |
